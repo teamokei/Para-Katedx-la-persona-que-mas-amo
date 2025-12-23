@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Para katedx, la persona que más amo</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<!-- HERO -->
+<header class="hero">
+    <div class="hero-content">
+        <h1>PARA EL AMOR DE MI VIDA</h1>
+        <p>Esta página está hecha con todo mi amor para ti; eres la persona más perfecta que puede existir.</p>
+
+        <!-- BOTÓN SORPRESA -->
+        <button class="btn-sorpresa" onclick="mostrarSorpresa()">
+            🎁 Presiona aquí
+        </button>
+    </div>
+</header>
+
+<!-- SECCIÓN MENSAJE -->
+<section class="mensaje">
+    <h2>TE AMO 💌</h2>
+    <p>
+        Desde que llegaste a mi vida, todo ha mejorado demasiado. Mi vida cobró sentido.
+        Gracias por estar siempre a mi lado en todo momento. Eres lo mejor que me pudo haber sucedido.
+    </p>
+</section>
+
+<!-- GALERÍA -->
+<section class="galeria">
+    <h2>MI MUJER</h2>
+
+    <div class="cards">
+        <div class="card">
+            <img src="imagen1.jpg" alt="Ella sonriendo">
+            <h3>Tu sonrisa</h3>
+            <p>
+                Tu sonrisa hermosa tiene algo inexplicable que hace que me sienta feliz incluso en mis días más difíciles.
+                No dejes de sonreir nunca, tienes la sonrisa más hermosa que puede existir, por eso quiero hacerte feliz para siempre.
+            </p>
+        </div>
+
+        <div class="card">
+            <img src="imagen2.jpg" alt="Ella hermosa">
+            <h3>Tu belleza</h3>
+            <p>
+                Eres hermosa por dentro y por fuera; cualquier parte que hay en ti me parece lo más perfecto que existe.
+                No puedo dejar de verte, porque tienes una belleza que me hipnotiza.
+                Es demasiado adictivo mirarte; ver cada detalle de tu rostro es mi pasatiempo favorito.
+            </p>
+        </div>
+
+        <div class="card">
+            <img src="imagen5.jpg" alt="Momentos especiales">
+            <h3>MI VIDA A TU LADO</h3>
+            <p>
+                Cada momento a tu lado se convierte en algo demasiado especial.
+                Quiero vivir cualquier tipo de experiencia a tu lado, no importa qué tan pequeña sea;
+                tú haces que todo sea inolvidable.
+            </p>
+        </div>
+    </div>
+</section>
+
+<!-- SECCIÓN ESPECIAL -->
+<section class="especial">
+    <div class="especial-texto">
+        <h2>MI LUGAR FAVORITO</h2>
+        <p>
+            No importa dónde estemos, mientras esté contigo siempre me sentiré en casa.
+            Tú eres mi compañera de vida, mi felicidad y mi mejor decisión.
+            Te agradezco por darle brillo a mi vida y por alegrarme en cada momento.
+            Anhelo que los dos tengamos una vida hermosa y feliz juntos, para siempre.
+            Eres la persona con la que quiero compartir toda mi vida.
+            Quiero estar solo contigo hasta que la muerte nos separe.
+            No importa lo que pase, el amor que tengo hacia ti seguirá intacto y con la misma intensidad de siempre.
+        </p>
+    </div>
+    <div class="especial-img">
+        <img src="imagen6.jpg" alt="Nosotros juntos">
+    </div>
+</section>
+
+<!-- MENSAJE SORPRESA OCULTO -->
+<div id="sorpresa" class="sorpresa">
+    <div class="sorpresa-contenido">
+        <h2>💖 LI SIENTO 💖</h2>
+        <p>
+            Perdón por todos esos malos momentos que te he hecho pasar.
+            He sido un tonto, pero quiero arreglar todo y darte lo mejor de mí para nunca perderte
+            y para que siempre estemos juntos, tú y yo, hasta el fin del mundo.
+            <br><br>
+            Te amo más de lo que las palabras pueden explicar.
+            Gracias por aparecer en mi vida, por elegirme y por hacerme tan feliz.
+            Siempre voy a estar para ti.
+        </p>
+        <button onclick="cerrarSorpresa()">Cerrar</button>
+    </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+    <p>
+        ERES LO MEJOR QUE EXISTE EN TODO EL UNIVERSO.
+        TE AGRADEZCO POR TODO LO QUE ME HAS BRINDADO Y POR TODO LO QUE ME HAS AYUDADO.
+    </p>
+</footer>
+
+<!-- JAVASCRIPT -->
+<script>
+    function mostrarSorpresa() {
+        document.getElementById("sorpresa").style.display = "flex";
+        document.getElementById("musica").play();
+    }
+
+    function cerrarSorpresa() {
+        document.getElementById("sorpresa").style.display = "none";
+    }
+</script>
+
+</body>
+</html>

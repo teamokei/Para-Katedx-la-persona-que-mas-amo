@@ -1,0 +1,407 @@
+@font-face {
+    font-family: 'AliceWonderland';
+    src: url('fonts/Alice_in_Wonderland_3.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+@font-face {
+    font-family: 'GingerBrand';
+    src: url('fonts/GingerBrand.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* VARIABLES DE COLOR (estilo Alice) */
+:root {
+    --negro: #0b0b0d;
+    --gris-oscuro: #16161a;
+    --rojo-sangre: #8b0000;
+    --rojo-vino: #a4161a;
+    --blanco-palido: #f2f2f2;
+    --sombra-profunda: rgba(0,0,0,0.8);
+}
+
+/* BODY */
+body {
+    font-family: 'Poppins', sans-serif;
+    background: radial-gradient(circle at top, #1a1a1d, #000);
+    color: var(--blanco-palido);
+    letter-spacing: 0.5px;
+}
+
+body {
+    font-family: 'GingerBrand', 'Poppins', sans-serif;
+    background: radial-gradient(circle at top, #1a1a1d, #000);
+    color: #f2f2f2;
+    letter-spacing: 0.8px;
+}
+
+/* HERO */
+.hero {
+    height: 100vh;
+    background:
+        linear-gradient(
+            rgba(0,0,0,0.85),
+            rgba(20,0,0,0.9)
+        ),
+        url("imagen7.jpg") center/cover no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    box-shadow: inset 0 0 120px #000;
+}
+
+.hero-content h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 3.2rem;
+    margin-bottom: 20px;
+    color: var(--blanco-palido);
+    text-shadow: 0 0 15px var(--rojo-sangre);
+}
+
+.hero-content p {
+    font-size: 1.2rem;
+    max-width: 600px;
+    margin: auto;
+    opacity: 0.9;
+}
+
+/* BOTÓN SORPRESA */
+.btn-sorpresa {
+    margin-top: 30px;
+    padding: 14px 35px;
+    font-size: 1rem;
+    border-radius: 0;
+    border: 2px solid var(--rojo-sangre);
+    background: transparent;
+    color: var(--blanco-palido);
+    cursor: pointer;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    transition: all 0.4s ease;
+}
+
+.btn-sorpresa:hover {
+    background: var(--rojo-sangre);
+    box-shadow: 0 0 20px var(--rojo-vino);
+    transform: scale(1.08);
+}
+
+/* MENSAJE */
+.mensaje {
+    padding: 80px 20px;
+    text-align: center;
+    max-width: 900px;
+    margin: auto;
+}
+
+.mensaje h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.4rem;
+    margin-bottom: 25px;
+    color: var(--rojo-vino);
+    text-shadow: 0 0 10px #000;
+}
+
+.mensaje p {
+    font-size: 1.1rem;
+    line-height: 1.9;
+    opacity: 0.9;
+}
+
+/* GALERÍA */
+.galeria {
+    padding: 80px 20px;
+    background: linear-gradient(to bottom, #0e0e11, #000);
+}
+
+.galeria h2 {
+    text-align: center;
+    font-family: 'Playfair Display', serif;
+    font-size: 2.4rem;
+    margin-bottom: 50px;
+    color: var(--rojo-vino);
+}
+
+/* CARDS */
+.cards {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 40px;
+}
+
+.card {
+    background: var(--gris-oscuro);
+    width: 280px;
+    border-radius: 0;
+    overflow: hidden;
+    border: 1px solid #2a0000;
+    box-shadow: 0 15px 40px var(--sombra-profunda);
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.card:hover {
+    transform: translateY(-15px) rotate(-1deg);
+    box-shadow: 0 0 30px var(--rojo-sangre);
+}
+
+.card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    filter: contrast(1.1) saturate(0.9);
+}
+
+.card h3 {
+    margin: 18px;
+    color: var(--rojo-vino);
+    font-family: 'Playfair Display', serif;
+}
+
+.card p {
+    margin: 0 18px 25px;
+    font-size: 0.95rem;
+    opacity: 0.85;
+}
+
+/* SECCIÓN ESPECIAL */
+.especial {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    padding: 90px 20px;
+    background: radial-gradient(circle, #1b0000, #000);
+}
+
+.especial-texto {
+    flex: 1;
+    padding: 30px;
+}
+
+.especial-texto h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.5rem;
+    margin-bottom: 25px;
+    color: var(--rojo-vino);
+}
+
+.especial-texto p {
+    font-size: 1.1rem;
+    line-height: 1.8;
+    opacity: 0.9;
+}
+
+.especial-img {
+    flex: 1;
+    padding: 30px;
+    text-align: center;
+}
+
+.especial-img img {
+    width: 100%;
+    max-width: 380px;
+
+    /* Margen externo */
+    margin: 20px;
+
+    /* Marco elegante */
+    padding: 12px;
+    background: #fff5f7;
+    border: 2px solid rgba(201, 24, 74, 0.4);
+
+    /* Estética */
+    border-radius: 25px;
+    box-shadow:
+        0 0 0 6px rgba(201, 24, 74, 0.08),
+        0 15px 30px rgba(0, 0, 0, 0.25);
+
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+
+/* VENTANA SORPRESA */
+.sorpresa {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.9);
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+.sorpresa-contenido {
+    background: linear-gradient(to bottom, #1a1a1a, #000);
+    padding: 40px;
+    max-width: 420px;
+    text-align: center;
+    border: 2px solid var(--rojo-sangre);
+    box-shadow: 0 0 40px var(--rojo-vino);
+    animation: aparecer 0.6s ease;
+}
+
+.sorpresa-contenido h2 {
+    color: var(--rojo-vino);
+    margin-bottom: 20px;
+    font-family: 'Playfair Display', serif;
+}
+
+.sorpresa-contenido p {
+    line-height: 1.8;
+    opacity: 0.9;
+}
+
+.sorpresa-contenido button {
+    margin-top: 25px;
+    padding: 12px 30px;
+    border: 2px solid var(--rojo-sangre);
+    background: transparent;
+    color: var(--blanco-palido);
+    cursor: pointer;
+    transition: all 0.4s ease;
+}
+
+.sorpresa-contenido button:hover {
+    background: var(--rojo-sangre);
+    box-shadow: 0 0 20px var(--rojo-vino);
+}
+
+/* FOOTER */
+footer {
+    background: #050505;
+    color: #aaa;
+    text-align: center;
+    padding: 25px;
+    font-size: 0.85rem;
+    letter-spacing: 1px;
+}
+
+/* ANIMACIÓN */
+@keyframes aparecer {
+    from {
+        transform: scale(0.8);
+        opacity: 0;
+    }
+    to {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+.hero-content h1,
+.mensaje h2,
+.galeria h2,
+.especial-texto h2,
+.sorpresa-contenido h2 {
+    font-family: 'AliceWonderland', 'Playfair Display', serif;
+    letter-spacing: 2px;
+}
+
+.hero-content h1 {
+    text-shadow:
+        0 0 10px #8b0000,
+        0 0 25px #000;
+}
+
+
+p {
+    font-size: 1.05rem;
+    line-height: 1.8;
+    opacity: 0.9;
+}
+
+footer {
+    font-family: 'GingerBrand', sans-serif;
+    letter-spacing: 1.2px;
+}
+
+.hero-content h1,
+.mensaje h2,
+.galeria h2,
+.especial-texto h2,
+.sorpresa-contenido h2 {
+    font-family: 'AliceWonderland', 'Playfair Display', serif;
+    letter-spacing: 2px;
+}
+
+p {
+    text-align: justify;
+    line-height: 1.8;
+}
+
+h1, h2, h3 {
+    text-align: center;
+}
+
+.card h3 {
+    margin-top: 15px;
+    margin-bottom: 10px;
+    letter-spacing: 1px;
+}
+
+@keyframes aparecer-suave {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.hero-content,
+.mensaje,
+.galeria,
+.especial,
+footer {
+    animation: aparecer-suave 1.5s ease forwards;
+}
+
+@keyframes titulo-alice {
+    from {
+        opacity: 0;
+        letter-spacing: 10px;
+        text-shadow: none;
+    }
+    to {
+        opacity: 1;
+        letter-spacing: 2px;
+        text-shadow: 0 0 8px rgba(200, 0, 80, 0.6);
+    }
+}
+
+h1, h2, h3 {
+    animation: titulo-alice 1.8s ease forwards;
+}
+
+.card {
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.card:hover {
+    transform: scale(1.05) rotate(-1deg);
+    box-shadow: 0 20px 40px rgba(150, 0, 50, 0.5);
+}
+
+@keyframes latido {
+    0%, 100% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.08);
+    }
+}
+
+.btn-sorpresa {
+    animation: latido 2s infinite;
+}
